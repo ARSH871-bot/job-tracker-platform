@@ -46,7 +46,7 @@ module "vpc" {
 
 module "eks" {
   source  = "terraform-aws-modules/eks/aws"
-  version = "21.30.2"
+  version = "21.31.0"
 
   name                = local.name
   kubernetes_version  = var.cluster_version
